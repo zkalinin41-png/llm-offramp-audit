@@ -1,0 +1,150 @@
+{
+  "synthetic": true,
+  "note": "Authored fixture replies for the offline demo. Not model output. Not a benchmark. Not a measured saving.",
+  "replies": {
+    "syn-extract-01": {
+      "mistral-eu": "{\n  \"invoice_id\": \"SYN-1001\",\n  \"vendor\": \"Northwind Fixture Co\",\n  \"total_eur\": 42.5\n}",
+      "scaleway-paris": "{\n  \"invoice_id\": \"SYN-1001\",\n  \"vendor\": \"Northwind Fixture Co\",\n  \"total_eur\": 42.5\n}",
+      "ollama-local": "{\"invoice_id\": \"SYN-1001\", \"vendor\": \"Northwind Fixture Co\", \"total_eur\": 43.5}",
+      "hetzner-vllm": "Not JSON. Fixture prose only."
+    },
+    "syn-extract-02": {
+      "mistral-eu": "{\n  \"ticket_id\": \"SYN-2002\",\n  \"priority\": \"high\",\n  \"age_hours\": 5\n}",
+      "scaleway-paris": "{\n  \"ticket_id\": \"SYN-2002\",\n  \"priority\": \"high\",\n  \"age_hours\": 5\n}",
+      "ollama-local": "{\"ticket_id\": \"SYN-2002\", \"priority\": \"high\", \"age_hours\": 6}",
+      "hetzner-vllm": "Not JSON. Fixture prose only."
+    },
+    "syn-extract-03": {
+      "mistral-eu": "{\n  \"name\": \"Riley Fixture\",\n  \"city\": \"Valletta\",\n  \"seats\": 3\n}",
+      "scaleway-paris": "{\n  \"name\": \"Riley Fixture\",\n  \"city\": \"Valletta\",\n  \"seats\": 3\n}",
+      "ollama-local": "{\"name\": \"Riley Fixture\", \"city\": \"Valletta\", \"seats\": 4}",
+      "hetzner-vllm": "Not JSON. Fixture prose only."
+    },
+    "syn-extract-04": {
+      "mistral-eu": "{\n  \"shipment_id\": \"SYN-9\",\n  \"delay_days\": 2,\n  \"hub\": \"Dock C\"\n}",
+      "scaleway-paris": "{\n  \"shipment_id\": \"SYN-9\",\n  \"delay_days\": 2,\n  \"hub\": \"Dock C\"\n}",
+      "ollama-local": "{\"shipment_id\": \"SYN-9\", \"delay_days\": 3, \"hub\": \"Dock C\"}",
+      "hetzner-vllm": "Not JSON. Fixture prose only."
+    },
+    "syn-class-01": {
+      "mistral-eu": "positive",
+      "scaleway-paris": "positive",
+      "ollama-local": "positive",
+      "hetzner-vllm": "positive"
+    },
+    "syn-class-02": {
+      "mistral-eu": "negative",
+      "scaleway-paris": "negative",
+      "ollama-local": "negative",
+      "hetzner-vllm": "negative"
+    },
+    "syn-class-03": {
+      "mistral-eu": "neutral",
+      "scaleway-paris": "neutral",
+      "ollama-local": "neutral",
+      "hetzner-vllm": "neutral"
+    },
+    "syn-class-04": {
+      "mistral-eu": "positive",
+      "scaleway-paris": "positive",
+      "ollama-local": "positive",
+      "hetzner-vllm": "positive"
+    },
+    "syn-sum-01": {
+      "mistral-eu": "A fixture company moved crates last quarter. A few were late, some spare parts were still missing, and someone asked for a later recount.",
+      "scaleway-paris": "A fixture company moved crates last quarter. A few were late, some spare parts were still missing, and someone asked for a later recount.",
+      "ollama-local": "Short fixture line.",
+      "hetzner-vllm": "Short fixture line."
+    },
+    "syn-sum-02": {
+      "mistral-eu": "The catalog has kettles, lids, and gaskets kept in two warehouses. A winter recount found extra gaskets.",
+      "scaleway-paris": "The catalog has kettles, lids, and gaskets kept in two warehouses. A winter recount found extra gaskets.",
+      "ollama-local": "Short fixture line.",
+      "hetzner-vllm": "Short fixture line."
+    },
+    "syn-sum-03": {
+      "mistral-eu": "A crane stop closed one dock for part of a day. Some pallets moved by hand and a pulley was ordered.",
+      "scaleway-paris": "A crane stop closed one dock for part of a day. Some pallets moved by hand and a pulley was ordered.",
+      "ollama-local": "Short fixture line.",
+      "hetzner-vllm": "Short fixture line."
+    },
+    "syn-sum-04": {
+      "mistral-eu": "Repeat buyers get a paper coupon with a 30 day limit. The rule is only for kettles and coupons do not stack.",
+      "scaleway-paris": "Repeat buyers get a paper coupon with a 30 day limit. The rule is only for kettles and coupons do not stack.",
+      "ollama-local": "Short fixture line.",
+      "hetzner-vllm": "Short fixture line."
+    },
+    "syn-qa-01": {
+      "mistral-eu": "18:00 UTC.",
+      "scaleway-paris": "18:00 UTC.",
+      "ollama-local": "A fixture reply that does not answer the question.",
+      "hetzner-vllm": "Unknown."
+    },
+    "syn-qa-02": {
+      "mistral-eu": "11 extra gaskets.",
+      "scaleway-paris": "11 extra gaskets.",
+      "ollama-local": "A fixture reply that does not answer the question.",
+      "hetzner-vllm": "Unknown."
+    },
+    "syn-qa-03": {
+      "mistral-eu": "Dock C.",
+      "scaleway-paris": "Dock C.",
+      "ollama-local": "A fixture reply that does not answer the question.",
+      "hetzner-vllm": "Unknown."
+    },
+    "syn-qa-04": {
+      "mistral-eu": "No. Staff may not stack two coupons.",
+      "scaleway-paris": "No. Staff may not stack two coupons.",
+      "ollama-local": "A fixture reply that does not answer the question.",
+      "hetzner-vllm": "Unknown."
+    },
+    "syn-code-01": {
+      "mistral-eu": "def fixture_stub():\n    return None\n",
+      "scaleway-paris": "def fixture_stub():\n    return None\n",
+      "ollama-local": "def fixture_stub():\n    return None\n",
+      "hetzner-vllm": "def fixture_stub():\n    return None\n"
+    },
+    "syn-code-02": {
+      "mistral-eu": "def fixture_stub():\n    return None\n",
+      "scaleway-paris": "def fixture_stub():\n    return None\n",
+      "ollama-local": "def fixture_stub():\n    return None\n",
+      "hetzner-vllm": "def fixture_stub():\n    return None\n"
+    },
+    "syn-code-03": {
+      "mistral-eu": "def fixture_stub():\n    return None\n",
+      "scaleway-paris": "def fixture_stub():\n    return None\n",
+      "ollama-local": "def fixture_stub():\n    return None\n",
+      "hetzner-vllm": "def fixture_stub():\n    return None\n"
+    },
+    "syn-code-04": {
+      "mistral-eu": "def fixture_stub():\n    return None\n",
+      "scaleway-paris": "def fixture_stub():\n    return None\n",
+      "ollama-local": "def fixture_stub():\n    return None\n",
+      "hetzner-vllm": "def fixture_stub():\n    return None\n"
+    },
+    "syn-reason-01": {
+      "mistral-eu": "The fixture stops here.",
+      "scaleway-paris": "The fixture stops here.",
+      "ollama-local": "The fixture stops here.",
+      "hetzner-vllm": "The fixture stops here."
+    },
+    "syn-reason-02": {
+      "mistral-eu": "The fixture stops here.",
+      "scaleway-paris": "The fixture stops here.",
+      "ollama-local": "The fixture stops here.",
+      "hetzner-vllm": "The fixture stops here."
+    },
+    "syn-reason-03": {
+      "mistral-eu": "The fixture stops here.",
+      "scaleway-paris": "The fixture stops here.",
+      "ollama-local": "The fixture stops here.",
+      "hetzner-vllm": "The fixture stops here."
+    },
+    "syn-reason-04": {
+      "mistral-eu": "The fixture stops here.",
+      "scaleway-paris": "The fixture stops here.",
+      "ollama-local": "The fixture stops here.",
+      "hetzner-vllm": "The fixture stops here."
+    }
+  }
+}

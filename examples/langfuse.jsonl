@@ -1,0 +1,1 @@
+{"id":"lf-1","type":"GENERATION","model":"gpt-4o-mini","input":[{"role":"user","content":"Classify the sentiment as one of: positive, negative, neutral. The mug is fine."}],"output":"neutral","usage":{"promptTokens":90,"completionTokens":8},"latency":0.4}

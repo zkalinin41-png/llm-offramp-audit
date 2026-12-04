@@ -1,0 +1,1 @@
+{"custom_id":"pair-1","request":{"model":"gpt-4o","messages":[{"role":"user","content":"What time does the fixture warehouse close?"}]},"response":{"model":"gpt-4o","choices":[{"message":{"role":"assistant","content":"18:00 UTC."}}],"usage":{"prompt_tokens":24,"completion_tokens":4}}}

@@ -1,0 +1,56 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: python -m pip install -e ".[dev]"
+      - name: Ruff
+        run: ruff check . && ruff format --check .
+      - name: Mypy
+        run: mypy --strict src/llm_offramp_audit
+      - name: Pytest
+        run: pytest
+
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m pip install -e .
+      - name: Offline demo
+        run: |
+          llm-offramp-audit --demo -o demo-out
+          test -s demo-out/report.html
+          test -s demo-out/report.md
+          test -s demo-out/report.json
+          test -s demo-out/routing-policy.yaml
+          test -s demo-out/litellm.config.yaml
+          test -s demo-out/openrouter-models.yaml
+          grep -q SYNTHETIC demo-out/report.html
+          python -c "import json,pathlib; p=json.loads(pathlib.Path('demo-out/report.json').read_text()); assert p['synthetic'] is True"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo-report
+          path: demo-out/
+          if-no-files-found: error

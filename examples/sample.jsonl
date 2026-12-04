@@ -1,0 +1,2 @@
+{"id":"ex-1","model":"gpt-4o","messages":[{"role":"system","content":"You answer briefly."},{"role":"user","content":"What time does the fixture warehouse close?"}],"response":"18:00 UTC.","prompt_tokens":40,"completion_tokens":6,"latency_ms":280}
+{"id":"ex-2","model":"gpt-4o","messages":[{"role":"user","content":"Extract JSON with keys invoice_id and total_eur from this fixture text: Invoice SYN-1 for 10 EUR."}],"response":"{\"invoice_id\":\"SYN-1\",\"total_eur\":10}","prompt_tokens":80,"completion_tokens":20}
