@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='688' viewBox='0 0 1100 688'>
+<rect width='100%' height='100%' rx='12' fill='#1c1915'/>
+<circle cx='22' cy='18' r='5' fill='#8d3b2c'/>
+<circle cx='40' cy='18' r='5' fill='#8a5b10'/>
+<circle cx='58' cy='18' r='5' fill='#1d6b45'/>
+<text x='78' y='23' fill='#a39886' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='14'>llm-offramp-audit --demo</text>
+<text x='22' y='58' fill='#d7e7cf' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>$ llm-offramp-audit --demo -o offramp-report</text>
+<text x='22' y='80' fill='#f0c36a' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>WARNING: anonymize logs before you audit them.</text>
+<text x='22' y='102' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>This tool redacts common emails, phone numbers, and key-shaped strings.</text>
+<text x='22' y='124' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>That pass is not a complete anonymizer, and it is not a legal basis for sending data anywhere.</text>
+<text x='22' y='146' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>Read the redacted sample before you pass --live. The default path makes no network calls.</text>
+<text x='22' y='168' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'></text>
+<text x='22' y='190' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>SYNTHETIC DEMO. The log and the candidate replies are fixtures shipped with this package.</text>
+<text x='22' y='212' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>No provider was contacted. Dollar figures are published list prices times those fixture token counts.</text>
+<text x='22' y='234' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>Do not quote them as a measured saving or as a model benchmark.</text>
+<text x='22' y='256' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'></text>
+<text x='22' y='278' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>SYNTHETIC DEMO. No network calls. Fixture replies, not model output.</text>
+<text x='22' y='300' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>Requests: 24. Priced: 24. Unpriced: 0.</text>
+<text x='22' y='322' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>Redacted: 1 email, 1 phone, 1 secret.</text>
+<text x='22' y='344' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>List-price difference per 1,000 requests at this mix (not a bill):</text>
+<text x='22' y='366' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  before:     $2.36</text>
+<text x='22' y='388' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  after:      $2.09</text>
+<text x='22' y='410' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  difference: $0.2732</text>
+<text x='22' y='432' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>Observed on this file: $0.0567 -&gt; $0.0501.</text>
+<text x='22' y='454' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>Tasks (sample confidence is not a confidence interval):</text>
+<text x='22' y='476' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  extraction       n=4   scored=4   low                          move         mistral-eu</text>
+<text x='22' y='498' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  classification   n=4   scored=4   low                          move         mistral-eu</text>
+<text x='22' y='520' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  summarization    n=4   scored=4   low                          review       -</text>
+<text x='22' y='542' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  short_qa         n=4   scored=4   low                          move         mistral-eu</text>
+<text x='22' y='564' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  code             n=4   scored=4   low                          keep         -</text>
+<text x='22' y='586' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>  long_reasoning   n=4   scored=4   low                          keep         -</text>
+<text x='22' y='608' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>Judge: not run. Routing uses deterministic checks only.</text>
+<text x='22' y='630' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>Wrote report.html, report.md, report.json, routing-policy.yaml, litellm.config.yaml, openrouter-models.yaml,</text>
+<text x='22' y='652' fill='#f3e6c8' font-family='JetBrains Mono, DejaVu Sans Mono, monospace' font-size='15'>redacted.jsonl</text>
+</svg>
