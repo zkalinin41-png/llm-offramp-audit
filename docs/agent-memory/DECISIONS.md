@@ -1,6 +1,6 @@
 # Decisions
 
-Short ADR-style notes. Add one when a choice should outlive the turn. Status is accepted unless marked otherwise. Keep this file under about 150 lines.
+Not auto-loaded. Open only when a decision is in question. Add one when a choice should outlive the turn. Status is accepted unless marked otherwise. No logs. No code.
 
 ## D1. Offline unless `--live`
 
