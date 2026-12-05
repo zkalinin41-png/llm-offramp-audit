@@ -20,3 +20,8 @@ class SpendRefused(AuditError):
 class LiveCallError(AuditError):
     def __init__(self, message: str) -> None:
         super().__init__(message, code=4)
+
+
+class WriteError(AuditError):
+    def __init__(self, message: str) -> None:
+        super().__init__(message, code=1)

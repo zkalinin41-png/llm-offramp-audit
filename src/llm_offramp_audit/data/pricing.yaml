@@ -1,9 +1,10 @@
 # List-price estimates for llm-offramp-audit.
 # Edit this file. The tool does not fetch prices.
-retrieved: "2026-12-04"
+retrieved: "2026-12-05"
 disclaimer: >
-  List-price estimates copied from the provider pages linked on each row,
-  retrieved on the date above. Prices change. Cached input, batch, long-context,
+  List-price estimates copied from the provider pages linked on each row.
+  The date above is the day this file was last updated. Each row's notes say
+  when that price was checked. Prices change. Cached input, batch, long-context,
   and regional discounts other than the Mistral EU multiplier below are not applied.
   This is not a quote and not an invoice.
 # Set a positive number to convert EUR list prices into the USD savings total.
@@ -17,42 +18,42 @@ models:
     input_per_million: 2.50
     output_per_million: 10.00
     source: https://developers.openai.com/api/docs/pricing
-    notes: "Standard column on the OpenAI pricing page (not batch, not priority)."
+    notes: "Standard column on the OpenAI pricing page (not batch, not priority). Copied 2026-12-04. Not re-checked on 2026-12-05."
   gpt-4o-mini:
     provider: openai
     currency: USD
     input_per_million: 0.15
     output_per_million: 0.60
     source: https://developers.openai.com/api/docs/pricing
-    notes: "Standard column on the OpenAI pricing page."
+    notes: "Standard column on the OpenAI pricing page. Copied 2026-12-04. Not re-checked on 2026-12-05."
   gpt-4.1:
     provider: openai
     currency: USD
     input_per_million: 2.00
     output_per_million: 8.00
     source: https://developers.openai.com/api/docs/pricing
-    notes: "Standard column on the OpenAI pricing page."
+    notes: "Standard column on the OpenAI pricing page. Copied 2026-12-04. Not re-checked on 2026-12-05."
   gpt-4.1-mini:
     provider: openai
     currency: USD
     input_per_million: 0.40
     output_per_million: 1.60
     source: https://developers.openai.com/api/docs/pricing
-    notes: "Standard column on the OpenAI pricing page."
+    notes: "Standard column on the OpenAI pricing page. Copied 2026-12-04. Not re-checked on 2026-12-05."
   gpt-5:
     provider: openai
     currency: USD
     input_per_million: 1.25
     output_per_million: 10.00
     source: https://developers.openai.com/api/docs/pricing
-    notes: "Standard column. The model page also lists this snapshot as deprecated; confirm before you rely on it."
+    notes: "Standard column. The model page also lists this snapshot as deprecated; confirm before you rely on it. Copied 2026-12-04. Not re-checked on 2026-12-05."
   gpt-5-mini:
     provider: openai
     currency: USD
     input_per_million: 0.25
     output_per_million: 2.00
     source: https://developers.openai.com/api/docs/pricing
-    notes: "Standard column on the OpenAI pricing page."
+    notes: "Standard column on the OpenAI pricing page. Copied 2026-12-04. Not re-checked on 2026-12-05."
   mistral-small-2603:
     provider: mistral
     currency: USD
@@ -62,12 +63,60 @@ models:
     source: https://docs.mistral.ai/inference/pricing
     regional_source: https://docs.mistral.ai/inference/regional-inference
     notes: >
-      Mistral Small 4 row (API id mistral-small-2603 on the model-selection page).
+      Mistral Small 4 (API id mistral-small-2603). Input $0.15 and output $0.60 per
+      million tokens on the pricing page, checked 2026-12-05, unchanged from 2026-12-04.
       Regional endpoints are billed at 1.1x list price. The EU candidate uses that multiplier.
+      Confirm the id is on api.eu.mistral.ai before a live run.
+  mistral-large-4-0:
+    provider: mistral
+    currency: USD
+    input_per_million: 0.70
+    output_per_million: 2.10
+    eu_multiplier: 1.1
+    source: https://docs.mistral.ai/inference/pricing
+    regional_source: https://docs.mistral.ai/inference/regional-inference
+    notes: >
+      Mistral Large 4. Pricing page checked 2026-12-05: input $0.70, output $2.10 per
+      million tokens. API ids on the model-selection page: mistral-large-4,
+      mistral-large-4-0, mistral-large-latest (https://docs.mistral.ai/inference/model-selection
+      and https://docs.mistral.ai/models/mistral-large-4-0). The 1.1 multiplier is the
+      regional-inference upcharge. This row does not mean the model is hosted in every region.
+  mistral-large-4:
+    provider: mistral
+    currency: USD
+    input_per_million: 0.70
+    output_per_million: 2.10
+    eu_multiplier: 1.1
+    source: https://docs.mistral.ai/inference/pricing
+    regional_source: https://docs.mistral.ai/inference/regional-inference
+    notes: "Alias of mistral-large-4-0. Same list price, checked 2026-12-05."
+  mistral-large-latest:
+    provider: mistral
+    currency: USD
+    input_per_million: 0.70
+    output_per_million: 2.10
+    eu_multiplier: 1.1
+    source: https://docs.mistral.ai/inference/pricing
+    regional_source: https://docs.mistral.ai/inference/regional-inference
+    notes: "Alias of mistral-large-4-0. Same list price, checked 2026-12-05."
   mistral-small-3.2-24b-instruct-2506:
     provider: scaleway
     currency: EUR
     input_per_million: 0.15
     output_per_million: 0.35
     source: https://www.scaleway.com/en/pricing/model-as-a-service/
-    notes: "Scaleway Generative APIs serverless list price, euros per million tokens."
+    notes: "Scaleway Generative APIs serverless list price, euros per million tokens. Checked 2026-12-05, unchanged."
+  llama-3.3-70b-instruct:
+    provider: scaleway
+    currency: EUR
+    input_per_million: 0.90
+    output_per_million: 0.90
+    source: https://www.scaleway.com/en/pricing/model-as-a-service/
+    notes: "Scaleway Generative APIs serverless list price, euros per million tokens. Pricing page checked 2026-12-05. Batch discount is not applied."
+  gpt-oss-120b:
+    provider: scaleway
+    currency: EUR
+    input_per_million: 0.15
+    output_per_million: 0.60
+    source: https://www.scaleway.com/en/pricing/model-as-a-service/
+    notes: "Scaleway Generative APIs serverless list price, euros per million tokens. Pricing page checked 2026-12-05. Batch discount is not applied."

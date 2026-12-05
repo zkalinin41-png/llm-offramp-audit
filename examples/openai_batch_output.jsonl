@@ -1,0 +1,2 @@
+{"id":"batch_req_1","custom_id":"batch-1","response":{"status_code":200,"request_id":"req_fixture","body":{"model":"gpt-4o-mini","choices":[{"message":{"role":"assistant","content":"positive"}}],"usage":{"prompt_tokens":28,"completion_tokens":2}}},"error":null}
+{"id":"batch_req_2","custom_id":"batch-2","response":{"status_code":400,"request_id":"req_failed","body":{"error":{"message":"fixture failure"}}},"error":null}

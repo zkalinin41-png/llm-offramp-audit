@@ -50,9 +50,17 @@ def load_pricing(path: Path | None = None) -> PriceTable:
     pricing_path = path if path is not None else default_pricing_path()
     try:
         raw_text = pricing_path.read_text(encoding="utf-8")
+    except UnicodeDecodeError as exc:
+        raise LoadError(
+            f"cannot decode pricing table {pricing_path} as UTF-8 "
+            f"({exc.reason} at byte {exc.start})"
+        ) from exc
     except OSError as exc:
-        raise LoadError(f"cannot read pricing table {pricing_path}: {exc}") from exc
-    loaded = yaml.safe_load(raw_text)
+        raise LoadError(f"cannot read pricing table {pricing_path}: {exc.strerror or exc}") from exc
+    try:
+        loaded = yaml.safe_load(raw_text)
+    except yaml.YAMLError as exc:
+        raise LoadError(f"pricing table {pricing_path} is not valid YAML: {exc}") from exc
     if not isinstance(loaded, dict):
         raise LoadError(f"pricing table {pricing_path} must be a mapping")
     data = cast(dict[str, Any], loaded)
