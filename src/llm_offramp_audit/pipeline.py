@@ -74,6 +74,8 @@ class AuditOptions:
     api_key_env: str | None
     timeout: float
     stdin_is_tty: bool = False
+    encoding: str | None = None
+    requests_path: Path | None = None
 
 
 def run_audit(options: AuditOptions, opener: UrlOpener | None = None) -> AuditReport:
@@ -84,7 +86,12 @@ def run_audit(options: AuditOptions, opener: UrlOpener | None = None) -> AuditRe
     else:
         if options.input_path is None:
             raise LoadError("pass a log file, or pass --demo")
-        loaded = load_path(options.input_path, options.fmt)
+        loaded = load_path(
+            options.input_path,
+            options.fmt,
+            encoding=options.encoding,
+            requests_path=options.requests_path,
+        )
         records = loaded.records
         mode = "live" if options.live else "dry_run"
         for warning in loaded.warnings:

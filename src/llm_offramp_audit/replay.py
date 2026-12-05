@@ -46,6 +46,8 @@ def default_opener(request: urllib.request.Request, timeout: float) -> bytes:
         raise LiveCallError(f"request failed: {exc.reason}") from exc
     except TimeoutError as exc:
         raise LiveCallError("request timed out") from exc
+    except OSError as exc:
+        raise LiveCallError(f"request failed: {exc}") from exc
 
 
 def confirm_spend(
@@ -73,7 +75,12 @@ def confirm_spend(
             "refusing live replay without --yes because stdin is not a terminal. No request was sent."
         )
     ask = prompter or input
-    answer = ask("Type replay to send the redacted sample: ")
+    try:
+        answer = ask("Type replay to send the redacted sample: ")
+    except EOFError as exc:
+        raise SpendRefused(
+            "confirmation ended before 'replay' was typed. No request was sent."
+        ) from exc
     if answer.strip() != "replay":
         raise SpendRefused("confirmation was not 'replay'. No request was sent.")
 
@@ -376,9 +383,20 @@ def _post_chat(
         },
         method="POST",
     )
-    raw = opener(request, timeout)
     try:
-        parsed = json.loads(raw.decode("utf-8"))
+        raw = opener(request, timeout)
+    except LiveCallError:
+        raise
+    except OSError as exc:
+        reason = getattr(exc, "reason", None)
+        detail = reason if reason not in (None, "") else exc
+        raise LiveCallError(f"request failed: {detail}") from exc
+    try:
+        decoded = raw.decode("utf-8")
+    except UnicodeDecodeError as exc:
+        raise LiveCallError(f"provider response from {url} is not UTF-8") from exc
+    try:
+        parsed = json.loads(decoded)
     except json.JSONDecodeError as exc:
         raise LiveCallError("provider returned non-JSON") from exc
     if not isinstance(parsed, dict):
